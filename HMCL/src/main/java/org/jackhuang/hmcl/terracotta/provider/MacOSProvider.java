@@ -45,10 +45,6 @@ public final class MacOSProvider implements ITerracottaProvider {
     public Status status() throws IOException {
         assert binary != null;
 
-        if (!Files.exists(Path.of("/Applications/terracotta.app"))) {
-            return Status.NOT_EXIST;
-        }
-
         return binary.status();
     }
 
